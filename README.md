@@ -7,7 +7,7 @@ ESPHome custom/external component for Winsen ZH03B laser particulate matter sens
 
 > 🟢 **NB**: Examples of using uart debug and commands directly in yaml (without custom components) are available in the [example](example/) folder.
 
-## 🌟 Features
+## Features
 
 - 📊 **PM1.0, PM2.5, and PM10.0** measurements in µg/m³
 - ✅ **Dual Mode Support**: Initiative (Passive) and Q&A modes
@@ -19,7 +19,7 @@ ESPHome custom/external component for Winsen ZH03B laser particulate matter sens
 - 📡 **UART communication** at 9600 baud
 - 🔧 **Customizable sensor parameters** (filters, device class, etc.)
 
-## 📦 Installation
+## Installation
 
 ### Method 1: External Components (Recommended)
 
@@ -35,7 +35,7 @@ external_components:
 2. Copy the `components/zh03b` folder to your ESPHome configuration directory
 3. Add the local component reference to your YAML
 
-## 🔌 Wiring
+## Wiring
 
 | ZH03B Pin | Function | ESP32 Pin | Wire Color |
 |-----------|----------|-----------|------------|
@@ -94,7 +94,7 @@ sensor:
       name: "PM 10.0"
 ```
 
-## 📊 Configuration Parameters
+## Configuration Parameters
 
 | Parameter | Type | Default | Description |
 |-----------|------|---------|-------------|
@@ -105,7 +105,7 @@ sensor:
 | `pm_10_0` | sensor | - | PM10.0 sensor configuration |
 | `uart_id` | id | - | UART bus ID reference |
 
-## 🔄 Operating Modes
+## Operating Modes
 
 ### Passive Mode (Initiative Upload)
 - Sensor continuously transmits data every second
@@ -121,7 +121,7 @@ sensor:
 - Ideal for battery-powered applications
 - Minimum 30s update interval, default 60s
 
-## 📊 Technical Specifications
+## Technical Specifications
 
 ### Power Consumption (from ZH03B datasheet)
 | Mode | Current | Description |
@@ -138,7 +138,7 @@ sensor:
 
 > 💡 **Tip**: Using Q&A mode with dormant periods significantly extends sensor lifetime by reducing laser diode usage and mechanical wear.
 
-## 💡 Use Cases
+## Use Cases
 
 ### Indoor Air Quality Monitor
 ```yaml
@@ -168,7 +168,7 @@ mode: QA
 update_interval: 15min
 ```
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### No Data Received
 - ✓ Check 5V power supply to sensor
@@ -193,7 +193,7 @@ logger:
 - Try Q&A mode for more control
 - Check for electromagnetic interference
 
-## 🛠️ Development
+## Development
 
 ### Project Structure
 ```
@@ -212,13 +212,13 @@ components/
 [D][zh03b:345]: Q&A mode - PM1.0: 4, PM2.5: 11, PM10: 14 µg/m³
 ```
 
-## 📚 Documentation
+## Documentation
 
 - [Detailed Examples](example/)
 - [ZH03B Datasheet (PDF)](https://www.winsen-sensor.com/d/files/zh03b-laser-dust-module-v2_1(1).pdf)
 - [Winsen Official Website](https://www.winsen-sensor.com/)
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please:
 1. Fork the repository
@@ -231,13 +231,13 @@ Contributions are welcome! Please:
 
 MIT License - see [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - ESPHome development team
 - ZH03B sensor manufacturers
 - Community contributors
 
-## 📞 Support
+## Support
 
 - 📖 [ESPHome Documentation](https://esphome.io/)
 - 💬 [Home Assistant Community](https://community.home-assistant.io/)
