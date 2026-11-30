@@ -46,7 +46,7 @@ external_components:
 
 > ⚠️ **Important**: Both TX and RX connections are required for Q&A mode operation
 
-## ⚙️ Configuration
+## Configuration
 
 ### Basic Setup (Initiative / Passive Mode)
 
